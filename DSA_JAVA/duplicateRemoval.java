@@ -40,6 +40,7 @@ public class duplicateRemoval {
         for (int i = 0; i < strArray.length; i++) {
             arr[i] = Integer.parseInt(strArray[i]);
         }
+        obj.close();
 
         System.out.println("Original Array");
         System.out.println(Arrays.toString(arr));
