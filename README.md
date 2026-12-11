@@ -31,6 +31,8 @@ Data_Structures/
 ├── DSA_Python/
 │   ├── 00-strings/
 │   └── 01-arrays/
+│       ├── searching/
+│       └── sorting/
 └── README.md
 ```
 
@@ -46,6 +48,13 @@ Data_Structures/
 | Array | Maximum subarray sum with Kadane's Algorithm | [`01-kadanes_aglorithm.py`](DSA_Python/01-arrays/01-kadanes_aglorithm.py) |
 | Array | Maximum sum rectangular submatrix | [`02-2D_kadanes_algorithm.py`](DSA_Python/01-arrays/02-2D_kadanes_algorithm.py) |
 | Array | Two Sum problem | [`03-2Sum-problem.py`](DSA_Python/01-arrays/03-2Sum-problem.py) |
+| Array | Three Sum problem | [`04-3Sum-problem.py`](DSA_Python/01-arrays/04-3Sum-problem.py) |
+| Searching | Linear search | [`01-linear_search.py`](DSA_Python/01-arrays/searching/01-linear_search.py) |
+| Searching | Binary search | [`02-binary_search.py`](DSA_Python/01-arrays/searching/02-binary_search.py) |
+| Searching | Jump search | [`03-jump_search.py`](DSA_Python/01-arrays/searching/03-jump_search.py) |
+| Sorting | Bubble sort in ascending order | [`01-bubble_sort_acs.py`](DSA_Python/01-arrays/sorting/01-bubble_sort_acs.py) |
+| Sorting | Bubble sort in descending order | [`02-bubble_sort_dsc.py`](DSA_Python/01-arrays/sorting/02-bubble_sort_dsc.py) |
+| Sorting | Selection sort in ascending order | [`03-selection_sort_asc.py`](DSA_Python/01-arrays/sorting/03-selection_sort_asc.py) |
 
 ### Run a Python solution
 
