@@ -16,7 +16,8 @@ def selection_sort(nums):
     
 
 if __name__=="__main__":
-    nums = [2, 5, 8, 12, 16, 23, 38, 56, 72, -8, -3, 1, 2, 3, 4, 8, 9]
-
+    # nums = [2, 5, 8, 12, 16, 23, 38, 56, 72, -8, -3, 1, 2, 3, 4, 8, 9]
+    n = input()
+    nums = [int(x) for x in n.split(", ")]
     result = selection_sort(nums)
     print(result)
